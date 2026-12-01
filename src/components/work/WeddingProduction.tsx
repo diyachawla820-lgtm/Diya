@@ -24,35 +24,35 @@ export default function WeddingProduction() {
         <FadeInOnScroll>
           <StatsCounter stats={weddingStats} />
         </FadeInOnScroll>
+      </div>
 
-        <div className="mt-20">
-          <FadeInOnScroll>
-            <h4 className="font-serif text-2xl font-bold text-charcoal mb-8 text-center">
-              Scenes from the Celebration
-            </h4>
-          </FadeInOnScroll>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {weddingPhotos.map(({ title, image, position }) => (
-              <button
-                key={image}
-                type="button"
-                onClick={() => open(image, title)}
-                className="group overflow-hidden rounded-2xl bg-white text-left shadow-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-charcoal"
-                aria-label={`Enlarge photo: ${title}`}
-              >
-                <div className="aspect-[4/3] overflow-hidden">
-                  <img
-                    src={image}
-                    alt={title}
-                    loading="lazy"
-                    className="h-full w-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
-                    style={{ objectPosition: position }}
-                  />
-                </div>
-                <span className="block px-5 py-4 font-semibold text-charcoal">{title}</span>
-              </button>
-            ))}
-          </div>
+      <div className="mx-auto mt-20 max-w-[88rem] px-4 md:px-6">
+        <FadeInOnScroll>
+          <h4 className="font-serif text-2xl font-bold text-charcoal mb-8 text-center">
+            Scenes from the Celebration
+          </h4>
+        </FadeInOnScroll>
+        <div className="grid gap-4 md:grid-cols-3">
+          {weddingPhotos.map(({ title, image, position }) => (
+            <button
+              key={image}
+              type="button"
+              onClick={() => open(image, title)}
+              className="group overflow-hidden rounded-2xl bg-white text-left shadow-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-charcoal"
+              aria-label={`Enlarge photo: ${title}`}
+            >
+              <div className="aspect-[4/3] overflow-hidden">
+                <img
+                  src={image}
+                  alt={title}
+                  loading="lazy"
+                  className="h-full w-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
+                  style={{ objectPosition: position }}
+                />
+              </div>
+              <span className="block px-5 py-4 font-semibold text-charcoal">{title}</span>
+            </button>
+          ))}
         </div>
       </div>
     </div>
