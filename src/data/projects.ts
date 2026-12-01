@@ -1,15 +1,5 @@
 import { getAssetPath } from '@/utils/assets'
 
-export interface PlanVsRealityItem {
-  label: string
-  planImage: string | null
-  realityImage: string | null
-  planCaption: string
-  realityCaption: string
-  planPosition?: string
-  realityPosition?: string
-}
-
 export interface StatItem {
   value: number
   suffix: string
@@ -23,32 +13,10 @@ export const weddingStats: StatItem[] = [
   { value: 100, suffix: '%', label: 'Client Satisfaction' },
 ]
 
-export const planVsReality: PlanVsRealityItem[] = [
-  {
-    label: 'Ceremony Setup',
-    planImage: getAssetPath('/images/EventLayout.png'),
-    realityImage: getAssetPath('/images/EventLayoutReal.jpg'),
-    planCaption: 'AutoCAD floor plan with precise seating grid',
-    realityCaption: 'Seating arranged for 500 under open-air mandap',
-    realityPosition: '50% 88%',
-  },
-  {
-    label: 'Reception Layout',
-    planImage: getAssetPath('/images/3DSketchup.png'),
-    realityImage: getAssetPath('/images/ReceptionImage.jpg'),
-    planCaption: 'SketchUp 3D render of table arrangements',
-    realityCaption: 'Actual setup of table arrangements',
-    planPosition: '0% 50%',
-    realityPosition: '25% 50%',
-  },
-  {
-    label: 'Décor Installation',
-    planImage: getAssetPath('/images/DecorInstallationMoodBoard.png'),
-    realityImage: getAssetPath('/images/DecorInstallation.jpg'),
-    planCaption: 'Mood board with floral palette and textures',
-    realityCaption: 'Hanging fabric banners and scroll drapes suspended between trees',
-    realityPosition: '50% 30%',
-  },
+export const weddingPhotos = [
+  { title: 'Open-air ceremony', image: getAssetPath('/images/EventLayoutReal.jpg'), position: '50% 88%' },
+  { title: 'Reception tables', image: getAssetPath('/images/ReceptionImage.jpg'), position: '25% 50%' },
+  { title: 'Hanging fabric installation', image: getAssetPath('/images/DecorInstallation.jpg'), position: '50% 30%' },
 ]
 
 export const moodBoards = [

@@ -1,12 +1,10 @@
-import WeddingArchitect from './WeddingArchitect'
-import SpatialStorytelling from './SpatialStorytelling'
+import WeddingProduction from './WeddingProduction'
 import BrandDigital from './BrandDigital'
 
 export default function WorkShowcase() {
   return (
     <div>
-      <WeddingArchitect />
-      <SpatialStorytelling />
+      <WeddingProduction />
       <BrandDigital />
     </div>
   )
