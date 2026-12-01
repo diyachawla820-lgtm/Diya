@@ -26,7 +26,7 @@ export default function WeddingProduction() {
         </FadeInOnScroll>
       </div>
 
-      <div className="mx-auto mt-20 max-w-[88rem] px-4 md:px-6">
+      <div className="mt-20 px-6">
         <FadeInOnScroll>
           <h4 className="font-serif text-2xl font-bold text-charcoal mb-8 text-center">
             Scenes from the Celebration
