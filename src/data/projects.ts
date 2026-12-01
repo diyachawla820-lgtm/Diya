@@ -15,7 +15,7 @@ export const weddingStats: StatItem[] = [
 
 export const weddingPhotos = [
   { title: 'Open-air ceremony', image: getAssetPath('/images/EventLayoutReal.jpg'), position: '50% 88%' },
-  { title: 'Reception tables', image: getAssetPath('/images/ReceptionImage.jpg'), position: '25% 50%' },
+  { title: 'Courtyard reception', image: getAssetPath('/images/ReceptionCourtyard.jpg'), position: '50% 50%' },
   { title: 'Hanging fabric installation', image: getAssetPath('/images/DecorInstallation.jpg'), position: '50% 30%' },
 ]
 
