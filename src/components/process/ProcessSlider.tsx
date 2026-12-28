@@ -12,11 +12,11 @@ export default function ProcessSlider() {
             Process
           </span>
           <h3 className="font-serif text-3xl md:text-4xl font-bold text-charcoal mb-4">
-            From Mood Board to Moment
+            Haldi in Bloom
           </h3>
           <p className="text-muted text-lg max-w-2xl">
-            Every event begins with a feeling. These mood boards capture the initial
-            vision before it becomes reality.
+            Marigold garlands, woven cane and block-printed umbrellas set the scene
+            for a Haldi celebration on the lawn.
           </p>
         </FadeInOnScroll>
       </div>

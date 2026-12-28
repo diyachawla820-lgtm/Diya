@@ -8,14 +8,14 @@ interface MoodBoardCardProps {
 export default function MoodBoardCard({ title, image }: MoodBoardCardProps) {
 
   return (
-    <div className="group shrink-0 w-64 sm:w-80 md:w-96">
+    <div className="group shrink-0 w-[85vw] md:w-[640px]">
       <div className="overflow-hidden rounded-xl">
-        <div className="transition-transform duration-500 group-hover:scale-105">
+        <div className="transition-transform duration-500 group-hover:scale-[1.01]">
           <PlaceholderImage
             label={`Mood Board,${title}`}
             src={image}
             icon="🎨"
-            className="w-full aspect-[3/4]"
+            className="w-full aspect-video"
           />
         </div>
       </div>
